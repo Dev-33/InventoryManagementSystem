@@ -1,0 +1,136 @@
+/* @import url('https://fonts.googleapis.com/css2?family=REM:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+  }
+
+
+.log-head,*{
+        font-family: "REM", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+}
+.gradient-custom {
+    /* fallback for old browsers */
+    /* background: #6a11cb; */
+    
+    /* Chrome 10-25, Safari 5.1-6 */
+    /* background: -webkit-linear-gradient(to right, rgba(106, 17, 203, 1), rgba(37, 117, 252, 1)); */
+    
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    /* background: linear-gradient(to right, rgba(106, 17, 203, 1), rgba(37, 117, 252, 1)) */
+    /* }
+    @media (max-width:600px) {
+        .sec{
+            height: 100%;
+            width: 100%;
+            border-radius: 0;
+        }     */
+    /* }
+     */ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     @import url('https://fonts.googleapis.com/css2?family=REM:wght@300;400;600&display=swap');
+
+     * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+         font-family: "REM", sans-serif;
+     }
+     
+     body {
+         background-color: #1F1F1F;
+     }
+     
+     .login-container {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         height: 100vh;
+     }
+     
+     .login-card {
+         width: 350px;
+         background: rgba(255, 255, 255, 0.07);
+         backdrop-filter: blur(12px);
+         border-radius: 15px;
+         padding: 30px;
+         box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);
+         text-align: center;
+     }
+     
+     .log-head {
+         font-size: 24px;
+         font-weight: 600;
+         color: #ffffff;
+         margin-bottom: 10px;
+     }
+     
+     .sub-text {
+         font-size: 14px;
+         color: #cccccc;
+         margin-bottom: 15px;
+     }
+     
+     .input-group {
+         width: 100%;
+         margin-bottom: 15px;
+         text-align: left;
+     }
+     
+     .input-group label {
+         font-size: 14px;
+         color: #bbbbbb;
+         margin-bottom: 5px;
+         display: block;
+     }
+     
+     .input-group input {
+         width: 100%;
+         padding: 10px;
+         border-radius: 8px;
+         border: none;
+         outline: none;
+         background: rgba(255, 255, 255, 0.1);
+         color: #ffffff;
+         font-size: 16px;
+     }
+     
+     .btn-login {
+         width: 100%;
+         padding: 10px;
+         background: linear-gradient(90deg, #ff416c, #ff4b2b);
+         border: none;
+         border-radius: 8px;
+         color: #fff;
+         font-size: 16px;
+         cursor: pointer;
+     }
+     
+     .redirect-text {
+         margin-top: 15px;
+         color: #bbbbbb;
+     }
+     
+     .redirect-text span {
+         color: #ff416c;
+         cursor: pointer;
+     }
+     

@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: InventoryManagementSystem
+  config:
+    import: optional:file:.env[.properties]
+
+  datasource:
+    url: ${DATASOURCE_URL}
+    username: ${DATASOURCE_USER}
+    password: ${DATASOURCE_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver   # Ensure you're using the correct driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect  # Use MySQL 8 dialect
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8000
+
+app:
+  jwt-secret: iJdyW3Iqh62BS9VaTAg/K34K81bgk0Z3F2Io8MSIuWY=
+  jwt-expiration-milliseconds: 43200000
+
+frontend:
+  url: ${FRONTEND_URL}
